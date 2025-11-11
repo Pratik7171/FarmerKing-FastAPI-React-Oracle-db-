@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+*.sqlite3
+*.db
+*.egg-info/
+dist/
+build/
+
+# Local config / secrets
+.env
+.env.* 
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / React
+node_modules/
+build/
+frontend/build/
+
+# IDEs
+.vscode/
+.idea/
+
+# Data / large files (do NOT commit large csvs; track separately)
+data/
+notebooks/
+*.csv
+*.pkl
+
+# System
+*.log
